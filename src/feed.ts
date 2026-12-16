@@ -21,4 +21,4 @@ console.log(
 // }
 
 type Impossible = string & number;
-const value: Impossible = 1;
+// const value: Impossible = 1;
