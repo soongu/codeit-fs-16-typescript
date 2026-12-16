@@ -22,3 +22,15 @@ console.log(
 
 type Impossible = string & number;
 // const value: Impossible = 1;
+
+
+// 피드에 보여 줄 글 - 게시물이면 글을, 작성자만 있는 값이면 누구의 게시물인지를
+function captionOf(post: Post | WithAuthor) {
+  if ('caption' in post) {
+    return post.caption;
+  }
+  return `@${post.author.username}의 게시물`;
+}
+
+console.log(captionOf(item));
+console.log(captionOf({ author: { username: 'hana' } }));
